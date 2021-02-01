@@ -1,4 +1,4 @@
-## Planning and progress check stuff
+## Planning and progress check
 
 ### 01/31/2021
 * Installed and build env for dev:
