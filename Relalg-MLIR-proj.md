@@ -10,3 +10,10 @@
 * started working on intial ver relalg dialect
   * [PR5](https://github.com/fexolm/arcise/pull/5)
 * some documentations work
+
+### 02/13/2021
+* research on Relation algebra dialect structures design
+
+### 02/20/2021
+* different prototypes were tested before commit
+* disscussed with @fexolm Parser integration
