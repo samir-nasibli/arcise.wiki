@@ -24,7 +24,7 @@
 * Add initial SQL frontend
 * Relalg dialect dev
 
-### 03/20/2021
+### 03/13/2021
 * Initial Projection op
 
 ### 03/20/2021
