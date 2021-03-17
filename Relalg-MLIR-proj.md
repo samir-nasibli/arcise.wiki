@@ -29,3 +29,8 @@
 
 ### 03/20/2021
 * dev
+
+## TODO
+* groupby
+* join
+* filter
