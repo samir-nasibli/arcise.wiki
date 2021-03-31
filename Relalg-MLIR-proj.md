@@ -14,7 +14,15 @@
 
 ### 02/13/2021
 * research on Relation algebra dialect structures design
-* Initial implementing runtime functions for llvm lowering 
+* Initial implementing runtime functions for llvm lowering
+
+### 03/14/2021
+* start lowering to arrow
+
+## 3/31/2021
+* misc updates
+* update printer
+* projection op init
 
 ### 02/20/2021
 * different prototypes were tested before commit
